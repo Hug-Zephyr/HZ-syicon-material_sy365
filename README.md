@@ -1,113 +1,42 @@
 [中文](https://github.com/siyuan-note/icon-sample/blob/main/README.zh-CN.md)
 
-# SiYuan icon sample
+# SiYuan Material Design Icons (v3.6.5)
 
-## Get started
+Restore the classic Material Design icons from SiYuan v3.6.5. This icon pack brings back
+the original Material Design style icons — solid-filled, 32×32 grid — that were
+included as a built-in icon set in SiYuan v3.6.5.
 
-* Make a copy of this repo as a template with the <kbd>Use this template</kbd> button, please note that the repo name
-  must be the same as the icon name, the default branch must be `main`
-* Clone your repo to a local development folder. For convenience, you can place this folder in
-  your `{workspace}/conf/appearance/icons/` folder
+## Overview
 
-## Development
+- **199 icons** in total
+- **32×32 viewBox** with solid fill style
+- SVG id: `iconsMaterial`
+- Source: SiYuan v3.6.5 `app/appearance/icons/material/`
+- Minimum app version: **3.7.0**
 
-* icon.json
-* icon.png (160*160)
-* preview.png (1024*768)
-* README*.md
-* icon.js
+## Why this icon pack?
 
-## icon.json
+Starting from v3.7.0, SiYuan replaced its built-in ant and material icon sets with the new
+Litheness style (24×24, stroke-based). This icon pack lets you keep the classic Material
+Design look while staying on the latest SiYuan version.
 
-```json
-{
-  "name": "icon-sample",
-  "author": "Vanessa",
-  "url": "https://github.com/siyuan-note/icon-sample",
-  "version": "0.0.4",
-  "minAppVersion": "3.7.0",
-  "displayName": {
-    "default": "Icon Sample",
-    "zh-CN": "图标示例"
-  },
-  "description": {
-    "default": "This is a icon sample",
-    "zh-CN": "这是一个图标示例"
-  },
-  "readme": {
-    "default": "README.md",
-    "zh-CN": "README.zh-CN.md"
-  },
-  "funding": {
-    "openCollective": "",
-    "patreon": "",
-    "github": "",
-    "custom": [
-      "https://ld246.com/sponsor"
-    ]
-  },
-  "keywords": [
-    "sample", "示例"
-  ]
-}
-```
+## Installation
 
-* `name`: Icon name, must be the same as the repo name, and must be unique globally (no duplicate icon names in the
-  marketplace)
-* `author`: Icon author name
-* `url`: Icon repo URL
-* `version`: Icon version number, it is recommended to follow the [semver](https://semver.org/) specification
-* `minAppVersion`: Minimum version number of SiYuan that supports this icon
-* `displayName`: Widget display name, mainly used for display in the marketplace list, supports multiple languages
-    * `default`: Default language, must exist
-    * `zh-CN`, `en` and other languages: optional, must be [BCP 47](https://tools.ietf.org/html/bcp47) tags (e.g. `zh-CN`, `zh-TW`, `en`, `ja`, `pt-BR`)
-* `description`: Icon description, mainly used for display in the marketplace list, supports multiple languages
-    * `default`: Default language, must exist
-    * `zh-CN`, `en` and other languages: optional, must be BCP 47 tags
-* `readme`: readme file name, mainly used to display in the marketplace details page, supports multiple languages
-    * `default`: Default language, must exist
-    * `zh-CN`, `en` and other languages: optional, must be BCP 47 tags
-* `funding`: Icon sponsorship information
-    * `openCollective`: Open Collective name
-    * `patreon`: Patreon name
-    * `github`: GitHub login name
-    * `custom`: Custom sponsorship link list
-* `keywords`: Search keyword list, used for marketplace search function
+1. Download `package.zip` from the latest release
+2. In SiYuan, go to **Settings → Appearance → Icons**
+3. Click the **...** menu and select **Import**
+4. Choose the downloaded `package.zip`
+5. Select "Material Style (v3.6.5)" as your icon set
 
-## Package
+## Package Contents
 
-No matter which method is used to compile and package, we finally need to generate a package.zip, which contains at
-least the following files:
+- `icon.png` (160×160)
+- `preview.png` (1024×768)
+- `icon.js`
+- `icon.json`
+- `README.md` / `README.zh-CN.md`
 
-* icon.png
-* preview.png
-* README*.md
-* icon.js
-* icon.json
+## License
 
-## List on the marketplace
-
-* Generate the package.zip
-* Create a new GitHub release using your new version number as the "Tag version". See here for an
-  example: https://github.com/siyuan-note/icon-sample/releases
-* Upload the file package.zip as binary attachments
-* Publish the release
-
-If it is the first release, please create a pull request to
-the [Community Bazaar](https://github.com/siyuan-note/bazaar) repository and modify the icons.json file in it. This
-file is the index of all community icon repositories, the format is:
-
-```json
-{
-  "repos": [
-    "username/reponame"
-  ]
-}
-```
-
-After the PR is merged, the bazaar will automatically update the index and deploy through GitHub Actions. When releasing
-a new version of the icon in the future, you only need to follow the above steps to create a new release, and you
-don't need to PR the community bazaar repo.
-
-Under normal circumstances, the community bazaar repo will automatically update the index and deploy every hour,
-and you can check the deployment status at https://github.com/siyuan-note/bazaar/actions.
+This icon pack restores icons from the SiYuan open-source project.
+See [SiYuan License](https://github.com/siyuan-note/siyuan/blob/main/LICENSE) for details.

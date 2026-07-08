@@ -1,30 +1,22 @@
 {
-  "name": "icon-sample",
-  "author": "Vanessa",
-  "url": "https://github.com/siyuan-note/icon-sample",
-  "version": "0.0.4",
+  "name": "material_sy365",
+  "author": "Hug-Zephyr",
+  "url": "https://github.com/Hug-Zephyr/HZ-syicon-material_sy365",
+  "version": "1.0.0",
   "minAppVersion": "3.7.0",
   "displayName": {
-    "default": "Icon Sample",
-    "zh-CN": "图标示例"
+    "default": "Material Style(sy3.6.5)",
+    "zh-CN": "Material 风格(sy3.6.5)"
   },
   "description": {
-    "default": "This is a icon sample",
-    "zh-CN": "这是一个图标示例"
+    "default": "Restore the classic Material Design icons from SiYuan v3.6.5",
+    "zh-CN": "恢复思源 v3.6.5 经典的 Material Design 风格图标"
   },
   "readme": {
     "default": "README.md",
     "zh-CN": "README.zh-CN.md"
   },
-  "funding": {
-    "openCollective": "",
-    "patreon": "",
-    "github": "",
-    "custom": [
-      "https://ld246.com/sponsor"
-    ]
-  },
   "keywords": [
-    "sample", "示例"
+    "material", "classic", "v3.6.5", "icon", "Material Design"
   ]
 }
